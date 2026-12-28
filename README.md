@@ -1,5 +1,9 @@
 # Comparing group means with one-way and factorial ANOVA
 
+**SPSS · Factorial ANOVA**  |  The estimated difference was nearly twice as large for Gentoo as for Chinstrap. This is why the interaction matters.
+
+![Mean mass differences were 805 g in Gentoo, 675 g in Adelie and 412 g in Chinstrap.](results.png)
+
 Two SPSS studies from my IST367 coursework at Hacettepe University. [Read the report in Turkish](report.pdf) or [download the 53 exported plots and tables](SPSS-figures.zip).
 
 ## 1. Do Steam game scores differ across publishers?
